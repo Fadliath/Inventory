@@ -1,0 +1,10 @@
+/* Besarkan logo sidebar */
+.brand-image {
+    height: 45px;   /* default ±33px */
+    width: auto;
+}
+
+/* Biar gak kepotong dan tetap rapi */
+.brand-link {
+    padding: 0.75rem 1rem;
+}
